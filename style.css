@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+/* *{
+  box-sizing: border-box;
+  margin:0;
+  padding:0;
+} */
+body{
+ background: #9ba2a8;
+}
+h1{
+  font-family: "Architects Daughter", cursive;
+  color: white;
+  font-size: 40px;
+}
+p{
+  color:white;
+   font-size: 28px;
+ font-family: "Indie Flower", cursive;
+}
+.container{
+  max-width: 500px;
+  margin: 0 auto;
+   background: #506a82;
+  padding: 20px;
+  border-radius: 8px;
+}
+.header{
+  width:100%;
+  height: auto;
+}
+button{
+  background: #dd9f40;
+  color: white;
+   font-family: "Architects Daughter", cursive;
+  font-size: 28px;
+}
+input{
+   font-family: "Architects Daughter", cursive;
+  font-size: 28px;
+  color: #ef695b;
+}
